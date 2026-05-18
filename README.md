@@ -24,4 +24,4 @@ Currently transitioning into Full Stack Web Development.
 Become a Junior Full Stack Developer in Switzerland
 
 ---
----> Consistency beats perfection — committing every day.
+⚡ Consistency beats perfection — committing every day.
